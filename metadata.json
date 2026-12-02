@@ -1,0 +1,6 @@
+{
+  "name": "חלודה בגשם — סרטון דמות התיל",
+  "description": "סרטון תלת־ממדי אינטראקטיבי של דמות התיל מהלכת בגשם ומחלידה בהדרגה, עם אפשרות הקלטה והורדת קובץ וידאו.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
